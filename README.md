@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Konstantin 👋</h1>
+  <h1>Hi, I'm F1N 👋</h1>
   <p><strong>Full-Stack Developer · GameDev Enthusiast</strong></p>
   <p>
     <a href="https://github.com/F1Nfx">
